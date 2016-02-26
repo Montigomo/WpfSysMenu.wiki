@@ -9,3 +9,4 @@ Just add the reference in your project, then some code like this:
 		</SysMenu:SysMenuControl>
 
 and 
+![](http://192.243.125.218/images/wpf_sm_a.jpg)
